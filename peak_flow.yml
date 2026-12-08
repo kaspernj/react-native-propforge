@@ -4,8 +4,6 @@ before_install:
   - echo "deb [signed-by=/etc/apt/keyrings/nodesource.gpg] https://deb.nodesource.com/node_24.x nodistro main" | sudo tee /etc/apt/sources.list.d/nodesource.list
   - sudo apt-get update
   - sudo apt-get install -y nodejs
-before_script:
-  - npm install
 environment:
   NODE_ENV: test
 builds:
@@ -22,6 +20,9 @@ builds:
       - "peak_flow.yml"
       - "!docs/**"
       - "!README*"
+    dependency_roots: &npm_dependencies
+      - path: .
+        install: npm ci --no-audit --no-fund
     script:
       - npm run test
   build_2:
@@ -37,6 +38,7 @@ builds:
       - "peak_flow.yml"
       - "!docs/**"
       - "!README*"
+    dependency_roots: *npm_dependencies
     script:
       - npm run lint
       - npm run typecheck
@@ -56,6 +58,7 @@ builds:
       - "peak_flow.yml"
       - "!docs/**"
       - "!README*"
+    dependency_roots: *npm_dependencies
     script:
       - npm run test:react-native-compatibility -- 0.78
   build_4:
@@ -71,6 +74,7 @@ builds:
       - "peak_flow.yml"
       - "!docs/**"
       - "!README*"
+    dependency_roots: *npm_dependencies
     script:
       - npm run test:react-native-compatibility -- 0.79
   build_5:
@@ -86,6 +90,7 @@ builds:
       - "peak_flow.yml"
       - "!docs/**"
       - "!README*"
+    dependency_roots: *npm_dependencies
     script:
       - npm run test:react-native-compatibility -- 0.80
   build_6:
@@ -101,5 +106,6 @@ builds:
       - "peak_flow.yml"
       - "!docs/**"
       - "!README*"
+    dependency_roots: *npm_dependencies
     script:
       - npm run test:react-native-compatibility -- 0.81
