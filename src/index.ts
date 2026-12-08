@@ -1,3 +1,4 @@
+export {StyleSheet} from "react-native"
 export {default as ActivityIndicator} from "./activity-indicator.js"
 export {default as FlatList} from "./flat-list.js"
 export {default as Image} from "./image.js"
