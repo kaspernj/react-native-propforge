@@ -17,7 +17,7 @@ builds:
       - "package-lock.json"
       - "tsconfig*.json"
       - "eslint.config.mjs"
-      - "peak_flow.yml"
+      - "tensorbuzz.yml"
       - "!docs/**"
       - "!README*"
     dependency_roots: &npm_dependencies
@@ -35,7 +35,7 @@ builds:
       - "package-lock.json"
       - "tsconfig*.json"
       - "eslint.config.mjs"
-      - "peak_flow.yml"
+      - "tensorbuzz.yml"
       - "!docs/**"
       - "!README*"
     dependency_roots: *npm_dependencies
@@ -55,7 +55,7 @@ builds:
       - "package-lock.json"
       - "tsconfig*.json"
       - "eslint.config.mjs"
-      - "peak_flow.yml"
+      - "tensorbuzz.yml"
       - "!docs/**"
       - "!README*"
     dependency_roots: *npm_dependencies
@@ -71,7 +71,7 @@ builds:
       - "package-lock.json"
       - "tsconfig*.json"
       - "eslint.config.mjs"
-      - "peak_flow.yml"
+      - "tensorbuzz.yml"
       - "!docs/**"
       - "!README*"
     dependency_roots: *npm_dependencies
@@ -87,7 +87,7 @@ builds:
       - "package-lock.json"
       - "tsconfig*.json"
       - "eslint.config.mjs"
-      - "peak_flow.yml"
+      - "tensorbuzz.yml"
       - "!docs/**"
       - "!README*"
     dependency_roots: *npm_dependencies
@@ -103,7 +103,7 @@ builds:
       - "package-lock.json"
       - "tsconfig*.json"
       - "eslint.config.mjs"
-      - "peak_flow.yml"
+      - "tensorbuzz.yml"
       - "!docs/**"
       - "!README*"
     dependency_roots: *npm_dependencies
