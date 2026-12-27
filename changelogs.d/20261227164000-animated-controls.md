@@ -1,0 +1,1 @@
+- Expose typed Animated.Value, Animated.ValueXY and Animated.timing alongside the existing hosts for React Native and web consumers.

@@ -17,6 +17,10 @@
       "types": "./build/activity-indicator.d.ts",
       "default": "./build/activity-indicator.js"
     },
+    "./animated": {
+      "types": "./build/animated.d.ts",
+      "default": "./build/animated.js"
+    },
     "./animated-flat-list": {
       "types": "./build/animated-flat-list.d.ts",
       "default": "./build/animated-flat-list.js"
@@ -129,7 +133,7 @@
   "scripts": {
     "build": "tsc -p tsconfig.build.json",
     "clean": "rm -rf build tsconfig.build.tsbuildinfo tsconfig.tsbuildinfo",
-    "lint": "eslint src tests --max-warnings 0",
+    "lint": "eslint src tests --max-warnings 0 && npm run typecheck",
     "prepare": "npm run build",
     "prepublishOnly": "npm run clean && npm run build",
     "release:patch": "release-patch",
