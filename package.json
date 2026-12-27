@@ -1,6 +1,6 @@
 {
   "name": "react-native-propforge",
-  "version": "1.0.8",
+  "version": "1.0.9",
   "description": "React Native component wrappers with extended dataSet support.",
   "type": "module",
   "files": [
