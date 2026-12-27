@@ -1,4 +1,5 @@
 export {StyleSheet} from "react-native"
+export {Animated, type AnimatedValue, type AnimatedValueXY} from "./animated.js"
 export {default as ActivityIndicator} from "./activity-indicator.js"
 export {default as FlatList} from "./flat-list.js"
 export {default as Image} from "./image.js"
@@ -47,19 +48,3 @@ export type {
   ViewProps,
   VirtualizedListProps
 } from "./types.js"
-
-import AnimatedFlatList from "./animated-flat-list.js"
-import AnimatedImage from "./animated-image.js"
-import AnimatedPressable from "./animated-pressable.js"
-import AnimatedScrollView from "./animated-scroll-view.js"
-import AnimatedText from "./animated-text.js"
-import AnimatedView from "./animated-view.js"
-
-export const Animated = {
-  FlatList: AnimatedFlatList,
-  Image: AnimatedImage,
-  Pressable: AnimatedPressable,
-  ScrollView: AnimatedScrollView,
-  Text: AnimatedText,
-  View: AnimatedView
-}
